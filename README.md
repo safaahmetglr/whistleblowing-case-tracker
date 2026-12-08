@@ -10,7 +10,7 @@ A small compliance process prototype: an Excel tracker calculates the deadlines 
 | **Solution** | One tracker with fixed process stages, calculated deadlines and a ready-made report. |
 | **Tools** | Excel, Python (pandas, openpyxl), Google Colab, a pretrained language model |
 | **Data** | 30 synthetic cases, review date 8 December 2026 |
-| **Status** | Prototype for demonstration, not for real cases |
+| **Status** | Prototype for demonstration, not tested on real data |
 
 ## What it shows
 
